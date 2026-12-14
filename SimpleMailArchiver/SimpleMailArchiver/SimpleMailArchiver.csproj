@@ -13,7 +13,7 @@
         <PackageReference Include="JetBrains.Annotations" Version="2026.2.0" />
         <PackageReference Include="FluentResults" Version="4.0.0"/>
         <PackageReference Include="MailKit" Version="5.1.0" />
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.0" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.1" />
         <PackageReference Include="SQLitePCLRaw.lib.e_sqlite3" Version="3.53.3" />
         <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="11.0.1">
             <PrivateAssets>all</PrivateAssets>
